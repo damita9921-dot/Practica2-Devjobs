@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevJobs - Empleos</title>
+  <link rel="stylesheet" href="styles-global.css">
+  <link rel="stylesheet" href="styles-empleos.css">
+</head>
+<body>
+  <header class="nav fixed">
+    <div class="container nav-inner">
+      <div class="brand">DevJobs</div>
+      <nav class="links">
+        <a href="index.html">Buscar</a>
+        <a href="empleos.html">Empleos</a>
+        <a href="#">Empresas</a>
+        <a href="#">Salarios</a>
+      </nav>
+      <div class="actions">
+        <button class="btn outline">Publicar un empleo</button>
+        <button class="btn">Iniciar sesión</button>
+        <div class="user">
+          <img src="avatar.jpg" alt="avatar" class="avatar">
+          <span class="username">TORREZ VALDIVIA DAMARIS</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container content">
+    <h1>Encuentra tu próximo trabajo</h1>
+    <p class="lead">Filtra por tecnología, ubicación, tipo de contrato y nivel de experiencia.</p>
+
+    <form class="filters">
+      <select name="tech">
+        <option>Tecnología</option>
+        <option>JavaScript</option>
+        <option>Python</option>
+        <option>Java</option>
+      </select>
+      <select name="location">
+        <option>Ubicación</option>
+        <option>La Paz</option>
+        <option>Santa Cruz</option>
+        <option>Remoto</option>
+      </select>
+      <select name="contract">
+        <option>Tipo de contrato</option>
+        <option>Full-time</option>
+        <option>Part-time</option>
+        <option>Freelance</option>
+      </select>
+      <select name="level">
+        <option>Nivel de experiencia</option>
+        <option>Junior</option>
+        <option>Semisenior</option>
+        <option>Senior</option>
+      </select>
+      <button class="btn">Filtrar</button>
+    </form>
+
+    <section class="jobs-list">
+      <!-- Oferta repetible 1 -->
+      <article class="job">
+        <h3>Ingeniero Frontend</h3>
+        <div class="meta">Startup XYZ · La Paz</div>
+        <p class="desc">Buscamos un desarrollador con experiencia en React y buenas prácticas de UI.</p>
+        <a class="btn" href="detalle-empleo.html">Aplicar</a>
+      </article>
+
+      <!-- Oferta repetible 2 -->
+      <article class="job">
+        <h3>Desarrollador Backend (Python)</h3>
+        <div class="meta">Tech Solutions · Remoto</div>
+        <p class="desc">API REST, Django/Flask, testing y despliegue en la nube.</p>
+        <a class="btn" href="detalle-empleo.html">Aplicar</a>
+      </article>
+
+      <!-- Oferta repetible 3 -->
+      <article class="job">
+        <h3>Full Stack Developer</h3>
+        <div class="meta">Empresa ABC · Santa Cruz</div>
+        <p class="desc">Proyecto con Node.js y Vue. Buenas prácticas y trabajo en equipo.</p>
+        <a class="btn" href="detalle-empleo.html">Aplicar</a>
+      </article>
+
+      <!-- Oferta repetible 4 -->
+      <article class="job">
+        <h3>Ingeniero de Datos</h3>
+        <div class="meta">DataCorp · Remoto</div>
+        <p class="desc">Pipelines, ETL y experiencia con Spark o Airflow.</p>
+        <a class="btn" href="detalle-empleo.html">Aplicar</a>
+      </article>
+
+    </section>
+
+    <nav class="pagination">
+      <a href="#">«</a>
+      <a href="#" class="active">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a href="#">5</a>
+      <a href="#">»</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2025 DevJobs — Proyecto práctico</div>
+  </footer>
+</body>
+</html>

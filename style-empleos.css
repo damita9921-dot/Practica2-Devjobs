@@ -1,0 +1,22 @@
+/* empleos.css */
+.content{
+    padding:28px 0
+}
+.filters{
+    display:flex; gap:10px; flex-wrap:wrap; margin:12px 0 24px
+}
+.filters select{padding:8px 10px; border-radius:8px; border:1px solid #ddd}
+.jobs-list{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.job{
+    background:var(--card); padding:16px; border-radius:10px; box-shadow:0 6px 14px rgba(2,6,23,0.04)
+}
+.job h3{margin:0}
+.job .meta{color:var(--muted); font-size:14px; margin:6px 0}
+.job .desc{color:var(--muted); margin-bottom:10px}
+.pagination{display:flex; gap:6px; justify-content:center; margin:28px 0}
+.pagination a{padding:8px 10px; border-radius:8px; text-decoration:none; color:var(--muted); border:1px solid transparent}
+.pagination a.active{background:var(--accent); color:white}
+
+@media (max-width:880px){
+  .jobs-list{grid-template-columns:1fr}
+}

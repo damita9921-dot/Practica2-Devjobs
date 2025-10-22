@@ -1,0 +1,20 @@
+/* detalle.css */
+.detail{
+    padding:28px 0
+}
+.job-header{
+    display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:18px
+}
+.meta{
+    color:var(--muted)
+}
+.section{
+    background:var(--card); padding:14px; border-radius:10px; margin-bottom:12px
+}
+.btn.large{
+    padding:12px 18px; font-size:16px
+}
+
+@media (max-width:720px){
+  .job-header{flex-direction:column; align-items:flex-start}
+}

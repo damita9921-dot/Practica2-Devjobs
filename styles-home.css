@@ -1,0 +1,44 @@
+/* home.css */
+.hero{
+    position:relative; min-height:60vh; display:flex; align-items:center
+    ;}
+.hero-overlay{
+    position:absolute; inset:0; background-image:url('hero.jpg'); background-size:cover; background-position:center; filter:blur(4px) brightness(0.5);
+}
+.hero-content{
+    position:relative; color:white; padding:64px 0; text-align:center
+}
+.hero h1{
+    font-size:34px; margin:0 0 10px
+}
+
+.hero .subtitle{
+    opacity:0.95; margin-bottom:18px
+}
+.search-bar{
+    display:flex; justify-content:center; gap:8px
+}
+.search-bar input{
+    padding:10px 12px; width:60%; max-width:520px; border-radius:8px; border:1px solid rgba(255,255,255,0.2)
+}
+.search-bar .btn{
+    padding:10px 16px
+}
+
+.why{
+    padding:48px 0
+}
+.cards{
+    display:flex; gap:16px; margin-top:18px
+}
+.card{
+    background:var(--card); padding:18px; border-radius:12px; flex:1; text-align:center; box-shadow:0 6px 18px rgba(2,6,23,0.06)
+}
+.card .icon{
+    font-size:28px
+}
+
+@media (max-width:880px){
+  .cards{flex-direction:column}
+  .search-bar input{width:100%}
+}
